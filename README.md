@@ -1,7 +1,8 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-
+# Name: Varadaram SK
+# Register Number:212223040232
 # AIM:
-To implement the classical planning algorithm using python.
+To solve Implementation of Classical Planning Algorithm using python.
 
 # Algorithm or Steps Involved:
 <ol>
@@ -46,9 +47,11 @@ print(plan)
 # Output:
 ```
 ['move_A_to_B', 'move_B_to_C']
+
 ```
-# Program:
-```
+# PROGRAM:
+~~~
+
 def is_goal_state(current_state, goal_state):
     return current_state == goal_state
 
@@ -115,11 +118,12 @@ actions = {
 plan = find_plan(initial_state, goal_state, actions)
 print(plan)
 
-```
+~~~
+# Exact output:
 
-# Output:
+<img width="1631" height="115" alt="image" src="https://github.com/user-attachments/assets/d2796a9e-61a3-4a72-a563-0da42414abf8" />
 
-![alt text](image.png)
 
 # Result:
-Therefore, Implementation of Classical Planning Algorithm is implemetated successfully.
+
+Therefore,Implementation of Classical Planning Algorithm is implemetated successfully.
